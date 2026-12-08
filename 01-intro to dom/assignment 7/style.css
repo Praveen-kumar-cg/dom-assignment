@@ -1,0 +1,59 @@
+body{
+    background-image: linear-gradient(to right, #ffc3a0 0%, #ffafbd 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container{
+    /* border: 2px solid red; */
+    height: 500px;
+    width: 700px;
+    margin: auto;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    background-image: linear-gradient(to top, #f77062 0%, #fe5196 100%);
+    margin-top: 50px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#counter{
+    height: 200px;
+    width: 200px;
+    display: flex;
+    justify-content: center;align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 100px;
+    font-weight: 600;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    border-radius: 50%;
+    color: #390099;
+    
+
+}
+button{
+    height: 50px;
+    width: 200px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    color: #0a28ec;
+    background-color: #2f0a29;
+    
+}
+.buttonmain{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    
+}
+button:hover{
+    transform:translate(0,-5px)
+}
